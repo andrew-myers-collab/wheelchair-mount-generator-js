@@ -2,6 +2,8 @@ WARNING: Do not let a mount block the brakes, wheels, controls, or the user's tr
 
 # wheelchair-mount-generator-js
 
+[![ci](https://github.com/andrew-myers-collab/wheelchair-mount-generator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/wheelchair-mount-generator-js/actions/workflows/ci.yml)
+
 ## Problem
 Wheelchair users often want a phone, cup, or tablet within reach, but frame tubes differ in diameter and bought mounts may not fit. The Python project `wheelchair-mount-generator` makes a two-part tube clamp with a phone cradle, cup holder, or tablet ledge from a few measurements. This project is the same tool in JavaScript (Node 22, no dependencies). It validates the settings with the same rule IDs, writes the same preset file, and estimates the load moment. It gives the same text and the same exit codes as the original on the same inputs, so a reader can compare the two implementations. It is a planning aid. It is not a medical device, and it is not load tested.
 
