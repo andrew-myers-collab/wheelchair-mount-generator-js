@@ -1,0 +1,2 @@
+Wheelchair mount generator. Not a medical device. Not load tested.
+TABLET-25 with 700 g: moment 0.39 N*m at the tube axis. Not load tested. Check the clamp often. Do not mount anything heavier than this example.

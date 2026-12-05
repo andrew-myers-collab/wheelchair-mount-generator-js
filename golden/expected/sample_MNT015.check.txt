@@ -1,0 +1,1 @@
+MNT015: arm_length over 60 mm is not allowed for a tablet

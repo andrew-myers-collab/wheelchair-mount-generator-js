@@ -1,0 +1,2 @@
+Wheelchair mount generator. Not a medical device. Not load tested.
+PHONE-22 with 200 g: moment 0.13 N*m at the tube axis. Not load tested. Check the clamp often. Do not mount anything heavier than this example.

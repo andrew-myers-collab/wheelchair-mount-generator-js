@@ -1,0 +1,551 @@
+[
+ {
+  "name": "check_ok_cup",
+  "args": [
+   "check",
+   "golden/inputs/ok_cup.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/ok_cup.check.txt"
+ },
+ {
+  "name": "check_ok_phone",
+  "args": [
+   "check",
+   "golden/inputs/ok_phone.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/ok_phone.check.txt"
+ },
+ {
+  "name": "check_ok_tablet",
+  "args": [
+   "check",
+   "golden/inputs/ok_tablet.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/ok_tablet.check.txt"
+ },
+ {
+  "name": "check_ok_ints_as_floats",
+  "args": [
+   "check",
+   "golden/inputs/ok_ints_as_floats.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/ok_ints_as_floats.check.txt"
+ },
+ {
+  "name": "check_edge_bore_tie",
+  "args": [
+   "check",
+   "golden/inputs/edge_bore_tie.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/edge_bore_tie.check.txt"
+ },
+ {
+  "name": "check_edge_arm_tie_mnt014",
+  "args": [
+   "check",
+   "golden/inputs/edge_arm_tie_mnt014.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/edge_arm_tie_mnt014.check.txt"
+ },
+ {
+  "name": "check_edge_whitespace_dupkey",
+  "args": [
+   "check",
+   "golden/inputs/edge_whitespace_dupkey.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/edge_whitespace_dupkey.check.txt"
+ },
+ {
+  "name": "check_edge_integer_like_keys",
+  "args": [
+   "check",
+   "golden/inputs/edge_integer_like_keys.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/edge_integer_like_keys.check.txt"
+ },
+ {
+  "name": "check_mnt001_other_accessory",
+  "args": [
+   "check",
+   "golden/inputs/mnt001_other_accessory.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt001_other_accessory.check.txt"
+ },
+ {
+  "name": "check_mnt001_unknown_key",
+  "args": [
+   "check",
+   "golden/inputs/mnt001_unknown_key.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt001_unknown_key.check.txt"
+ },
+ {
+  "name": "check_mnt002_missing_key",
+  "args": [
+   "check",
+   "golden/inputs/mnt002_missing_key.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt002_missing_key.check.txt"
+ },
+ {
+  "name": "check_mnt002_missing_accessory",
+  "args": [
+   "check",
+   "golden/inputs/mnt002_missing_accessory.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt002_missing_accessory.check.txt"
+ },
+ {
+  "name": "check_mnt002_empty_object",
+  "args": [
+   "check",
+   "golden/inputs/mnt002_empty_object.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt002_empty_object.check.txt"
+ },
+ {
+  "name": "check_mnt002_not_object",
+  "args": [
+   "check",
+   "golden/inputs/mnt002_not_object.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt002_not_object.check.txt"
+ },
+ {
+  "name": "check_mnt003_string",
+  "args": [
+   "check",
+   "golden/inputs/mnt003_string.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt003_string.check.txt"
+ },
+ {
+  "name": "check_mnt003_bool_null",
+  "args": [
+   "check",
+   "golden/inputs/mnt003_bool_null.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt003_bool_null.check.txt"
+ },
+ {
+  "name": "check_mnt003_nan",
+  "args": [
+   "check",
+   "golden/inputs/mnt003_nan.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt003_nan.check.txt"
+ },
+ {
+  "name": "check_mnt003_huge",
+  "args": [
+   "check",
+   "golden/inputs/mnt003_huge.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt003_huge.check.txt"
+ },
+ {
+  "name": "check_mnt004_int",
+  "args": [
+   "check",
+   "golden/inputs/mnt004_int.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt004_int.check.txt"
+ },
+ {
+  "name": "check_mnt004_float_literal",
+  "args": [
+   "check",
+   "golden/inputs/mnt004_float_literal.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt004_float_literal.check.txt"
+ },
+ {
+  "name": "check_mnt004_small_exp",
+  "args": [
+   "check",
+   "golden/inputs/mnt004_small_exp.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt004_small_exp.check.txt"
+ },
+ {
+  "name": "check_mnt004_big_exp",
+  "args": [
+   "check",
+   "golden/inputs/mnt004_big_exp.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt004_big_exp.check.txt"
+ },
+ {
+  "name": "check_mnt004_many",
+  "args": [
+   "check",
+   "golden/inputs/mnt004_many.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt004_many.check.txt"
+ },
+ {
+  "name": "check_mnt005_bolt",
+  "args": [
+   "check",
+   "golden/inputs/mnt005_bolt.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt005_bolt.check.txt"
+ },
+ {
+  "name": "check_mnt005_accessory",
+  "args": [
+   "check",
+   "golden/inputs/mnt005_accessory.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt005_accessory.check.txt"
+ },
+ {
+  "name": "check_mnt005_both",
+  "args": [
+   "check",
+   "golden/inputs/mnt005_both.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt005_both.check.txt"
+ },
+ {
+  "name": "check_mnt011_m6",
+  "args": [
+   "check",
+   "golden/inputs/mnt011_m6.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt011_m6.check.txt"
+ },
+ {
+  "name": "check_mnt012_equal_edge",
+  "args": [
+   "check",
+   "golden/inputs/mnt012_equal_edge.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/mnt012_equal_edge.check.txt"
+ },
+ {
+  "name": "check_mnt013_edge_equal",
+  "args": [
+   "check",
+   "golden/inputs/mnt013_edge_equal.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/mnt013_edge_equal.check.txt"
+ },
+ {
+  "name": "check_mnt013_over",
+  "args": [
+   "check",
+   "golden/inputs/mnt013_over.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/mnt013_over.check.txt"
+ },
+ {
+  "name": "check_mnt015_edge_60",
+  "args": [
+   "check",
+   "golden/inputs/mnt015_edge_60.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/mnt015_edge_60.check.txt"
+ },
+ {
+  "name": "check_mnt016_edge_half",
+  "args": [
+   "check",
+   "golden/inputs/mnt016_edge_half.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/mnt016_edge_half.check.txt"
+ },
+ {
+  "name": "check_mnt016_edge_over",
+  "args": [
+   "check",
+   "golden/inputs/mnt016_edge_over.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/mnt016_edge_over.check.txt"
+ },
+ {
+  "name": "check_bad_json",
+  "args": [
+   "check",
+   "golden/inputs/bad_json.json"
+  ],
+  "exit": 2,
+  "stdout": "expected/bad_json.check.txt"
+ },
+ {
+  "name": "check_empty_file",
+  "args": [
+   "check",
+   "golden/inputs/empty_file.json"
+  ],
+  "exit": 2,
+  "stdout": "expected/empty_file.check.txt"
+ },
+ {
+  "name": "check_sample_MNT010",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT010.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT010.check.txt"
+ },
+ {
+  "name": "check_sample_MNT011",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT011.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT011.check.txt"
+ },
+ {
+  "name": "check_sample_MNT012",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT012.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT012.check.txt"
+ },
+ {
+  "name": "check_sample_MNT013",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT013.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT013.check.txt"
+ },
+ {
+  "name": "check_sample_MNT014",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT014.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT014.check.txt"
+ },
+ {
+  "name": "check_sample_MNT015",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT015.json"
+  ],
+  "exit": 1,
+  "stdout": "expected/sample_MNT015.check.txt"
+ },
+ {
+  "name": "check_sample_MNT016",
+  "args": [
+   "check",
+   "golden/inputs/sample_MNT016.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/sample_MNT016.check.txt"
+ },
+ {
+  "name": "check_sample_my_cup",
+  "args": [
+   "check",
+   "golden/inputs/sample_my_cup.json"
+  ],
+  "exit": 0,
+  "stdout": "expected/sample_my_cup.check.txt"
+ },
+ {
+  "name": "check_missing_file",
+  "args": [
+   "check",
+   "golden/inputs/does_not_exist.json"
+  ],
+  "exit": 2,
+  "stdout": null
+ },
+ {
+  "name": "load_CUP-22_400",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "400"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_00.txt"
+ },
+ {
+  "name": "load_CUP-25_250",
+  "args": [
+   "load",
+   "CUP-25",
+   "--mass-g",
+   "250"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_01.txt"
+ },
+ {
+  "name": "load_PHONE-22_200",
+  "args": [
+   "load",
+   "PHONE-22",
+   "--mass-g",
+   "200"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_02.txt"
+ },
+ {
+  "name": "load_PHONE-19_150.5",
+  "args": [
+   "load",
+   "PHONE-19",
+   "--mass-g",
+   "150.5"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_03.txt"
+ },
+ {
+  "name": "load_TABLET-25_700",
+  "args": [
+   "load",
+   "TABLET-25",
+   "--mass-g",
+   "700"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_04.txt"
+ },
+ {
+  "name": "load_PHONE-32_0.001",
+  "args": [
+   "load",
+   "PHONE-32",
+   "--mass-g",
+   "0.001"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_05.txt"
+ },
+ {
+  "name": "load_CUP-22_1e7",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "1e7"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_06.txt"
+ },
+ {
+  "name": "load_CUP-22_1234567",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "1234567"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_07.txt"
+ },
+ {
+  "name": "load_CUP-22_inf",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "inf"
+  ],
+  "exit": 0,
+  "stdout": "expected/load_08.txt"
+ },
+ {
+  "name": "load_CUP-22_0",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "0"
+  ],
+  "exit": 2,
+  "stdout": "expected/load_09.txt"
+ },
+ {
+  "name": "load_CUP-22_-5",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "-5"
+  ],
+  "exit": 2,
+  "stdout": "expected/load_10.txt"
+ },
+ {
+  "name": "load_CUP-22_nan",
+  "args": [
+   "load",
+   "CUP-22",
+   "--mass-g",
+   "nan"
+  ],
+  "exit": 2,
+  "stdout": "expected/load_11.txt"
+ },
+ {
+  "name": "load_NOPE-1_100",
+  "args": [
+   "load",
+   "NOPE-1",
+   "--mass-g",
+   "100"
+  ],
+  "exit": 2,
+  "stdout": "expected/load_12.txt"
+ },
+ {
+  "name": "presets",
+  "args": [
+   "presets"
+  ],
+  "exit": 0,
+  "stdout": "expected/presets.txt",
+  "file": "presets/mount_presets.json",
+  "file_expected": "expected/mount_presets.json"
+ }
+]

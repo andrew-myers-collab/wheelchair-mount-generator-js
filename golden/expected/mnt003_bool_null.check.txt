@@ -1,0 +1,2 @@
+MNT003: 'clamp_wall' must be a number
+MNT003: 'clamp_gap' must be a number

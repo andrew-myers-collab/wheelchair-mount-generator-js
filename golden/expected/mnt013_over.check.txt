@@ -1,0 +1,1 @@
+MNT004: 'cradle_lip' = 15.5 is outside 3..15

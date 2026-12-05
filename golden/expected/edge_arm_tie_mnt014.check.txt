@@ -1,0 +1,2 @@
+MNT011: clamp_wall 3 is under 4.7 (wall around the bolt is under 2 mm)
+MNT014: arm_length is too long for a plastic clamp; use 64 mm or less

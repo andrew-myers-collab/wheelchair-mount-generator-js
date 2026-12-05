@@ -1,0 +1,1 @@
+MNT013: cradle_lip covers too much of the screen (over device_width / 4)

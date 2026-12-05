@@ -1,0 +1,4 @@
+OK
+bore 26.0 mm, clamp OD 36.0 mm, arm 40 mm
+bolt M5: ear center y = +-17.70 mm, nut trap depth 4.5 mm
+MNT016: tube diameter is not near a common size; measure your tube with a caliper

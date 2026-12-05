@@ -1,0 +1,2 @@
+MNT005: 'accessory' must be one of phone, cup, tablet
+MNT005: 'bolt_size' must be one of M4, M5, M6

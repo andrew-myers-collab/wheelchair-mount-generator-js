@@ -1,0 +1,3 @@
+OK
+bore 24.7 mm, clamp OD 34.7 mm, arm 40 mm
+bolt M5: ear center y = +-17.05 mm, nut trap depth 4.5 mm

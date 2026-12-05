@@ -1,0 +1,1 @@
+MNT012: cup_bottom_diameter must be at most cup_top_diameter - 5

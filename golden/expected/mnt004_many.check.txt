@@ -1,0 +1,4 @@
+MNT004: 'tube_diameter' = 10 is outside 15.0..35.0
+MNT004: 'tilt_angle' = 61 is outside 0..60
+MNT004: 'device_width' = 300 is outside 55..95
+MNT004: 'cradle_lip' = 1.5 is outside 3..15

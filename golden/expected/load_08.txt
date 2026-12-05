@@ -1,0 +1,2 @@
+Wheelchair mount generator. Not a medical device. Not load tested.
+CUP-22 with inf g: moment inf N*m at the tube axis. Not load tested. Check the clamp often. Do not mount anything heavier than this example.

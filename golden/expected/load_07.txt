@@ -1,0 +1,2 @@
+Wheelchair mount generator. Not a medical device. Not load tested.
+CUP-22 with 1.23457e+06 g: moment 1235.33 N*m at the tube axis. Not load tested. Check the clamp often. Do not mount anything heavier than this example.

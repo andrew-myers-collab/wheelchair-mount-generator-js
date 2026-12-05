@@ -1,0 +1,1 @@
+MNT011: clamp_wall 4 is under 5.2 (wall around the bolt is under 2 mm)

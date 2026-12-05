@@ -1,0 +1,1 @@
+MNT014: arm_length is too long for a plastic clamp; use 84 mm or less
